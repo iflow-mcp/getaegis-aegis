@@ -1,0 +1,5 @@
+[2026-04-01 06:56:49] [START] 开始执行步骤2：阅读代码
+[2026-04-01 06:57:09] [INFO] 语言类型识别为: nodejs
+[2026-04-01 06:57:14] [INFO] 项目合规性检查: 符合npm合规政策
+[2026-04-01 07:00:11] [SUCCESS] 本地测试成功！检测到3个工具: aegis_proxy_request, aegis_list_services, aegis_health
+[2026-04-01 07:00:11] [INFO] 测试环境变量: AEGIS_MASTER_KEY=test_master_key_123456789012345678901234567890123456789012345678901234567890, AEGIS_DATA_DIR=/tmp/aegis_test_data
